@@ -1,0 +1,3 @@
+Aluno: Ruan Regi Mendes Agustinelli Souza
+
+PS: No vscode do pc da Estácio ainda está dando aquele problema de não reconhecer os domains e schemas.
